@@ -1,0 +1,13 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /auth/v1
+
+spring:
+  datasource:
+    username: root
+    password: root
+    url: "jdbc:mysql://localhost:3306/vti_dtn2509_user_mng_spring"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
