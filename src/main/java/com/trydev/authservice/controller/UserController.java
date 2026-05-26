@@ -1,5 +1,6 @@
 package com.trydev.authservice.controller;
 
+import com.trydev.authservice.dto.request.LoginRequest;
 import com.trydev.authservice.dto.request.UserCreatorRequest;
 import com.trydev.authservice.dto.request.UserFilterRequest;
 import com.trydev.authservice.dto.request.UserUpdateRequest;
@@ -20,6 +21,11 @@ import java.util.List;
 @RequiredArgsConstructor
 public class UserController {
     private final UserService userService;
+
+    @PostMapping("/login")
+    public ResponseEntity<ApiResponse<List<UserResponse>>> login(@RequestBody LoginRequest request) {
+        return null;
+    }
 
     @GetMapping
     public ResponseEntity<ApiResponse<List<UserResponse>>> getAllUsers(Pageable pageable) {
